@@ -181,7 +181,7 @@ Explored decentralized calendar planning with **Tree-of-Thought reasoning** and 
 
 `Multi-agent SLMs` `Tree-of-Thought` `ACO`
 
-[**Explore repository →**](https://github.com/IshmitaBasu/Swarm-Planner-Agent)
+[**Explore repository →**](https://github.com/IshmitaBasu/swarm-multi-agent-planner)
 
 </td>
 </tr>
