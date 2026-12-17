@@ -120,6 +120,24 @@ How do **gender-equality outcomes evolve alongside changing political contexts**
 [**Explore repository →**](https://github.com/IshmitaBasu/FairWork)
 
 </td>
+<td width="50%" valign="top">
+
+### ⚽ PassIQ · The Pass That Never Happened
+
+![Football Analytics](https://img.shields.io/badge/FOOTBALL_ANALYTICS-0F766E?style=flat-square&logo=python&logoColor=white)
+![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=flat-square&logo=streamlit&logoColor=white)
+
+**Football analytics · December 2026**
+
+Built an end-to-end platform that explores **visible passing options** using StatsBomb 360 data from the 2022 FIFA World Cup. Combined a calibrated pass-completion model with expected threat to rank model-estimated alternatives in an interactive Decision Room.
+
+**Result:** Analysed **68,515 recorded passes** and ranked at least one visible option for **57,330 events (83.7%)**. The leading option remained stable under specified sensitivity checks in **64.5%** of ranked events.
+
+`Python` `SQL` `dbt` `DuckDB` `scikit-learn` `Streamlit` `Docker`
+
+[**GitHub →**](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened) · [**Live demo →**](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat)
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
