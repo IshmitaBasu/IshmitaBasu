@@ -119,7 +119,9 @@ How do **gender-equality outcomes evolve alongside changing political contexts**
 
 [**Explore repository →**](https://github.com/IshmitaBasu/FairWork)
 
+</td>
 </tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ⚽ PassIQ · The Pass That Never Happened
@@ -137,8 +139,7 @@ Built an end-to-end platform that explores **visible passing options** using Sta
 
 [**GitHub →**](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened) · [**Live demo →**](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat)
 
-</tr>
-<td>
+</td>
 <td width="50%" valign="top">
 
 ### 🛡️ Fraud Detection MLOps
@@ -154,6 +155,8 @@ An experimental pipeline built around **5 million transactions**, reproducible m
 [**Explore repository →**](https://github.com/IshmitaBasu/MLOps-Pipeline-for-Fraud-Detection-in-Financial-Data)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🧱 Retail Analytics Lakehouse
@@ -169,8 +172,6 @@ An analytics-ready retail platform with **incremental processing, tested dbt mar
 [**Explore repository →**](https://github.com/IshmitaBasu/retail-sales-operations-lakehouse)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ⚡ Energy Subscription Analytics
@@ -186,6 +187,8 @@ Modelled subscription and revenue metrics in BigQuery, with curated marts, Metri
 [**Explore repository →**](https://github.com/IshmitaBasu/Energy-Subscription-Analytics)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🐝 Swarm SLM Agents
@@ -198,9 +201,10 @@ Explored decentralized calendar planning with **Tree-of-Thought reasoning** and 
 
 `Multi-agent SLMs` `Tree-of-Thought` `ACO`
 
-[**Explore repository →**](https://github.com/IshmitaBasu/swarm-multi-agent-planner/tree/project-refinement-v1))
+[**Explore repository →**](https://github.com/IshmitaBasu/swarm-multi-agent-planner/tree/project-refinement-v1)
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
