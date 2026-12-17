@@ -119,7 +119,7 @@ How do **gender-equality outcomes evolve alongside changing political contexts**
 
 [**Explore repository →**](https://github.com/IshmitaBasu/FairWork)
 
-</td>
+</tr>
 <td width="50%" valign="top">
 
 ### ⚽ PassIQ · The Pass That Never Happened
@@ -137,7 +137,6 @@ Built an end-to-end platform that explores **visible passing options** using Sta
 
 [**GitHub →**](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened) · [**Live demo →**](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat)
 
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
